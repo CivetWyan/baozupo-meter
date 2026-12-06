@@ -1,0 +1,11 @@
+build/
+toolchain/
+dist/
+shots/
+research/mp/
+tests/fixtures/
+*.jks
+*.keystore
+*.idsig
+.keystore-pass
+.DS_Store

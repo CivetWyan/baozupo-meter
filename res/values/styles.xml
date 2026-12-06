@@ -1,0 +1,18 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#386447</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F5F6F2</item>
+    </style>
+    <color name="card">#F0F5EB</color>
+    <color name="ink">#203B2C</color>
+    <color name="muted">#66756A</color>
+    <color name="accent">#386447</color>
+    <color name="warning">#986A29</color>
+    <color name="water">#2D5F7C</color>
+    <string name="app_name">包租婆管家助手</string>
+    <string name="widget_description">剩余电量和水量、金额与今日用量，自动更新，可点按刷新。</string>
+</resources>
