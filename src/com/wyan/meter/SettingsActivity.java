@@ -33,7 +33,7 @@ public class SettingsActivity extends Activity {
         waterName=input(info,"水表名称",Profile.meterName(this,Protocol.WATER),"如 水表",InputType.TYPE_CLASS_TEXT);
 
         LinearLayout prices=section(root,"单价","表里存的是剩余度数 / 方数，乘以单价得到金额。请按你那里的实际收费填写。");
-        powerPrice=input(prices,"电价（元 / 度）",Profile.plain(Profile.price(this,Protocol.POWER)),"如 1",Ui.DECIMAL);
+        powerPrice=input(prices,"电价（元 / 度）",Profile.plain(Profile.price(this,Protocol.POWER)),"如 1.5",Ui.DECIMAL);
         waterPrice=input(prices,"水价（元 / m³）",Profile.plain(Profile.price(this,Protocol.WATER)),"如 11",Ui.DECIMAL);
 
         LinearLayout alarms=section(root,"余额不足提醒","每次抄表后，剩余金额低于下限就推送通知提醒充值；余额一直偏低时每 12 小时最多提醒一次。");
